@@ -35,7 +35,8 @@ BASE_DIR = Path(__file__).resolve().parent
 HERMES_HOME = Path(os.getenv("HERMES_HOME", Path.home() / "AppData" / "Local" / "hermes"))
 STATE_DB = HERMES_HOME / "state.db"
 SKILLS_DIR = HERMES_HOME / "skills"
-APP_DB = BASE_DIR / "kantor.db"
+_VERCEL = bool(os.getenv("VERCEL"))
+APP_DB = Path("/tmp/kantor.db") if _VERCEL else BASE_DIR / "kantor.db"
 
 app = FastAPI(title="Kantor Virtual — Mission Control", version="1.0.0")
 
