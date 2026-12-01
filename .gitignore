@@ -5,3 +5,4 @@ venv/
 .vercel/
 kantor.db
 *.log
+.vercel
