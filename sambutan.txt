@@ -1,0 +1,27 @@
+========================================
+   SELAMAT DATANG DI KANTOR VIRTUAL
+========================================
+
+Halo! Ini ruang kerja 3D tempat agen AI
+bekerja seperti rekan satu kantor.
+
+--- CARA PAKAI ---
+- Geser 1 jari / klik kiri + geser  : putar pandangan
+- Scroll atau cubit 2 jari          : zoom in / out
+- Klik kucing                       : lihat detail agen
+
+--- ALAMAT AKSES ---
+Laptop   : http://127.0.0.1:8100
+HP (Wi-Fi sama) : http://192.168.0.123:8100
+Jaringan lain   : https://approved-taylor-associate-completing.trycloudflare.com
+
+--- ISI RUANGAN ---
+3 meja kerja, tiap meja ada kucing agen:
+  - Frontend Dev   (tabung uji / kode)
+  - Backend Dev    (komputer)
+  - QA & Release   (rilis)
+
+Selamat bekerja. Kalau ada yang kaku,
+bilang saja -- kita rapikan.
+
+========================================
